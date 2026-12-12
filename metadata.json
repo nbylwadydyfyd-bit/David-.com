@@ -1,0 +1,10 @@
+{
+  "name": "Remix David@.com — منصة تعلم البرمجة والإنجليزية مجاناً",
+  "description": "منصة تعليمية مجانية بالكامل لتعلم البرمجة (جافاسكريبت وبايثون) واللغة الإنجليزية للمبرمجين والحياة اليومية مع مختبر كود مباشر ونطق صوتي وتتبع التقدم.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
