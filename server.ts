@@ -105,7 +105,7 @@ function createApp() {
     }
 
     const parsed = validatePronounceRequest(req.body);
-    if (!parsed.ok) {
+    if (!parsed.ok || !parsed.value) {
       res.status(400).json({ error: parsed.error });
       return;
     }
@@ -187,7 +187,7 @@ function createApp() {
     }
 
     const parsed = validateEvaluateRequest(req.body);
-    if (!parsed.ok) {
+    if (!parsed.ok || !parsed.value) {
       res.status(400).json({ error: parsed.error });
       return;
     }
